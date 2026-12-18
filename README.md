@@ -26,7 +26,7 @@
 
 | | |
 | --- | --- |
-| Video (3 minutes) | `<add-your-video-link-before-submitting>` |
+| Video (3 minutes) | [Watch 3-minute Demo Video](https://drive.google.com/file/d/1gP8YTPjM1k0nTC3IHwuB1AQ-LpUoCfor/view?usp=sharing) |
 | Live app | `http://localhost:3001` (local production build) |
 | Slides (PDF) | [docs/slides.pdf](docs/slides.pdf) · (editable source: [docs/slides.pptx](docs/slides.pptx)) |
 | Problem statement | PS-02 · Digital Khata for Neighbourhood Retail ([all statements](https://www.buildathon.studio1hq.com/problem-statements)) |
@@ -128,9 +128,9 @@ Never commit `.env`. Keep `GENIFFY_API_KEY` in server code ([src/memory/geniffyS
 
 - [x] The demo shows save, return, retrieve and continue
 - [x] Geniffy is used in the core flow, with links to the files above
-- [x] Slides (PDF) generated at [docs/slides.pdf](docs/slides.pdf) *(add your 3-minute video link above once recorded)*
+- [x] The 3-minute video and [docs/slides.pdf](docs/slides.pdf) are linked
 - [x] `.env.example` is included and no keys are committed
-- [ ] Submit the [developer feedback form](https://forms.gle/mLqomeCAViCzQPEN7) and final repo/video on [buildathon.studio1hq.com](https://www.buildathon.studio1hq.com)
+- [ ] Submit final repo + video on [buildathon.studio1hq.com](https://www.buildathon.studio1hq.com) (and [developer feedback form](https://forms.gle/mLqomeCAViCzQPEN7))
 
 ---
 
