@@ -89,7 +89,7 @@ WhatsApp/voice inputs captured in [src/app/](src/app/) flow to the Express API a
 ## Run it locally
 
 ```bash
-git clone <repo-url>
+git clone https://github.com/uddipta9/parar-khata.git
 cd parar-khata
 cp .env.example .env    # add GENIFFY_API_KEY and optional GENIFFY_REGION=in
 npm install
@@ -122,7 +122,7 @@ Never commit `.env`. Keep `GENIFFY_API_KEY` in server code ([src/memory/geniffyS
 
 | Name | Role | GitHub |
 | --- | --- | --- |
-| Uddipta Kumar Nath | Full-Stack & Geniffy Architecture | `@<your-github-handle>` |
+| Uddipta Kumar Nath | Full-Stack & Geniffy Architecture | [@uddipta9](https://github.com/uddipta9) |
 
 ## Submission checklist
 
