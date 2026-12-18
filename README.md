@@ -27,7 +27,7 @@
 | | |
 | --- | --- |
 | Video (3 minutes) | [Watch 3-minute Demo Video](https://drive.google.com/file/d/1gP8YTPjM1k0nTC3IHwuB1AQ-LpUoCfor/view?usp=sharing) |
-| Live app | `http://localhost:3001` (local production build) |
+| Live app | [https://parar-khata.onrender.com](https://parar-khata.onrender.com) |
 | Slides (PDF) | [docs/slides.pdf](docs/slides.pdf) · (editable source: [docs/slides.pptx](docs/slides.pptx)) |
 | Problem statement | PS-02 · Digital Khata for Neighbourhood Retail ([all statements](https://www.buildathon.studio1hq.com/problem-statements)) |
 
